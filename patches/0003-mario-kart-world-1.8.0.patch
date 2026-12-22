@@ -1,0 +1,41 @@
+diff --git a/dm/games/0400C3F00006E000/patches.py b/dm/games/0400C3F00006E000/patches.py
+index 9aaa071b..1f1f3a58 100644
+--- a/dm/games/0400C3F00006E000/patches.py
++++ b/dm/games/0400C3F00006E000/patches.py
+@@ -11,9 +11,12 @@ from nso_asm import ADRP, B, BL
+ # host holds those frames 2 vsyncs. Until the host has decided a step, and at fps_target 0, the game's own choice runs. x8, x16 and x17 are free at the site (x8 is loaded there;
+ # the function uses neither x16 nor x17). Lichii (a GPL emulator; only the facts were taken) found the mode load (its commit 8f70204825: ldr w8,[x19,#0x210], 2 = 30 fps,
+ # CPU time at +0x128, whole frame at +0xe8)
+-def frame_step(ctx):
++# 1.8.0 (v917504) has the same function at main+0x69cbb0, with the same fields (mode +0x210, interval +0x214, CPU time +0x128) and the vsync counter at main+0x37c8438, signed
++# return addresses (its paciasp moves both sites 4 bytes on) and a new way to pick mode 0's interval (a running CPU time balance at +0x218). Modes 1 and 2 are stored as they are, so
++# the stub means the same there; the function uses neither x16 nor x17 (disassembly, 2026-12-22)
++def frame_step(ctx, site_off=0xa0, interval_off=0x13c):
+     here, emit, fs_site, fs_put, FS_STATE_OFF, base = ctx.here, ctx.emit, ctx.site, ctx.put, ctx.state, ctx.base
+-    site, interval = base + 0xa0, base + 0x13c
++    site, interval = base + site_off, base + interval_off
+     ctx.step_max = 2   # the stub caps the step at the game's own intervals: the host holds frames at most 2 vsyncs, or hold 3 played at 2/3 speed and the debt it paid back was lost (upstream 1e3fd031)
+     fs_site(site, '681242b9')       # ldr w8,[x19,#0x210]
+     fs_site(interval, '681602b9')   # str w8,[x19,#0x214]: the interval, then the frame goes on
+@@ -39,8 +42,12 @@ def frame_step(ctx):
+     emit(0xb9421268); emit(B(here(), site + 4))   # orig: ldr w8,[x19,#0x210]; back
+     fs_put(site, [B(site, start)], 'frame interval: the host\'s step, at most 2, unless the game\'s 30 fps mode is set (state page target fps; 0 = the game\'s choice by CPU time)')
+ 
++def frame_step_180(ctx): frame_step(ctx, 0xa4, 0x140)
++
++
+ MATCH_FRAME_STEP = {'main': [
+     {'name': 'frame interval from the host\'s step', 'size': 0x290, 'fingerprints': ['fe68735d459ac00d848aa10c5da10964193abc0c950c35cafe5203606de3ea29'], 'stub': frame_step},   # v0 main+0x3a9e28
++    {'name': 'frame interval from the host\'s step', 'size': 0x28c, 'fingerprints': ['f5ff6fbab4ddd6eb8be409727bbc0cbf68ef791aa143a1043253cdbb771cc365'], 'stub': frame_step_180},   # 1.8.0 main+0x69cbb0
+ ]}
+ 
+ # The job runners' per-item yields (Ghidra study 2026-11-28, E3; DM_MKW_YIELD_MASK). Four copies of the engine's parallel job runner (main+0x18fc80, 0x11dc B, which the main thread
+@@ -92,7 +99,7 @@ STUBS = {'9e244438c3d8ef1c703a6a85ef99c4f0': claim_yield}   # v0 main
+ BINDING = [
+     {'what': 'frame interval from the host\'s step', 'now': 'game', 'goal': 'game', 'purpose': 'frame rate',
+      'why': "the game's own interval choice, found by its function's fingerprint on any build that keeps the function",
+-     'checked': 'v0 main: one function with this fingerprint, the site and its free registers read by disassembly (2026-11-08)'},
++     'checked': 'v0 main: one function with this fingerprint, the site and its free registers read by disassembly (2026-11-08); 1.8.0 main: the same function at main+0x69cbb0 (2026-12-22)'},
+     {'what': "the job runners' per-item yields on one claim in 32 (DM_MKW_YIELD_MASK)", 'now': 'build', 'goal': 'game', 'purpose': 'power',
+      'why': "19 bl YieldThread right after an ldadd claim in four copies of the engine's job runner, at fixed sites of one build; a generic claim_yield rule of the rewriter (OoT's 11, Bananza's 8 sites) would carry it",
+      'kept': 'one build (v0); the generic rule waits for the OoT and Bananza sites to be checked as progress loops',

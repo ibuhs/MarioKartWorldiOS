@@ -1,0 +1,94 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 400" width="1280" height="400" role="img" aria-label="MarioKartWorldiOS: Mario Kart World, native on iPhone">
+<defs><linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#1b1440"/><stop offset="0.45" stop-color="#7a2a5e"/><stop offset="0.75" stop-color="#e4572e"/><stop offset="1" stop-color="#ffb347"/></linearGradient>
+<linearGradient id="fade" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#120c2c" stop-opacity="0.85"/><stop offset="0.55" stop-color="#120c2c" stop-opacity="0.3"/><stop offset="1" stop-color="#120c2c" stop-opacity="0"/></linearGradient></defs>
+<rect width="1280" height="400" fill="url(#sky)"/>
+<circle cx="980" cy="236" r="74" fill="#ffe3a3"/>
+<path d="M560 262 L640 200 L720 206 L760 238 L850 238 L880 188 L960 184 L990 244 L1080 246 L1120 206 L1220 200 L1280 232 L1280 400 L560 400 Z" fill="#4a1c3f"/>
+<path d="M0 262 H1280 V400 H0 Z" fill="#2c1230"/>
+<path d="M972.3 262.0 L973.0 262.0 L971.7 262.5 L970.9 262.5 Z" fill="#d8342c"/>
+<path d="M987.0 262.0 L987.7 262.0 L989.1 262.5 L988.3 262.5 Z" fill="#d8342c"/>
+<path d="M973.0 262.0 L987.0 262.0 L988.3 262.5 L971.7 262.5 Z" fill="#403a4b"/>
+<path d="M970.9 262.5 L971.7 262.5 L967.8 264.2 L966.6 264.2 Z" fill="#f4efe6"/>
+<path d="M988.3 262.5 L989.1 262.5 L993.3 264.2 L992.1 264.2 Z" fill="#f4efe6"/>
+<path d="M971.7 262.5 L988.3 262.5 L992.1 264.2 L967.8 264.2 Z" fill="#3a3444"/>
+<path d="M979.7 262.5 L980.2 262.5 L980.3 264.2 L979.6 264.2 Z" fill="#ffd86b"/>
+<path d="M966.6 264.2 L967.8 264.2 L961.2 266.9 L959.4 266.9 Z" fill="#d8342c"/>
+<path d="M992.1 264.2 L993.3 264.2 L1000.3 266.9 L998.4 266.9 Z" fill="#d8342c"/>
+<path d="M967.8 264.2 L992.1 264.2 L998.4 266.9 L961.2 266.9 Z" fill="#403a4b"/>
+<path d="M959.4 266.9 L961.2 266.9 L951.8 270.6 L949.0 270.6 Z" fill="#f4efe6"/>
+<path d="M998.4 266.9 L1000.3 266.9 L1009.8 270.6 L1007.0 270.6 Z" fill="#f4efe6"/>
+<path d="M961.2 266.9 L998.4 266.9 L1007.0 270.6 L951.8 270.6 Z" fill="#3a3444"/>
+<path d="M979.3 266.9 L980.4 266.9 L980.2 270.6 L978.6 270.6 Z" fill="#ffd86b"/>
+<path d="M949.0 270.6 L951.8 270.6 L939.3 275.5 L935.4 275.5 Z" fill="#d8342c"/>
+<path d="M1007.0 270.6 L1009.8 270.6 L1021.7 275.5 L1017.8 275.5 Z" fill="#d8342c"/>
+<path d="M951.8 270.6 L1007.0 270.6 L1017.8 275.5 L939.3 275.5 Z" fill="#403a4b"/>
+<path d="M935.4 275.5 L939.3 275.5 L923.6 281.4 L918.3 281.4 Z" fill="#f4efe6"/>
+<path d="M1017.8 275.5 L1021.7 275.5 L1035.8 281.4 L1030.4 281.4 Z" fill="#f4efe6"/>
+<path d="M939.3 275.5 L1017.8 275.5 L1030.4 281.4 L923.6 281.4 Z" fill="#3a3444"/>
+<path d="M977.4 275.5 L979.7 275.5 L978.6 281.4 L975.4 281.4 Z" fill="#ffd86b"/>
+<path d="M918.3 281.4 L923.6 281.4 L904.3 288.4 L897.3 288.4 Z" fill="#d8342c"/>
+<path d="M1030.4 281.4 L1035.8 281.4 L1051.7 288.4 L1044.7 288.4 Z" fill="#d8342c"/>
+<path d="M923.6 281.4 L1030.4 281.4 L1044.7 288.4 L904.3 288.4 Z" fill="#403a4b"/>
+<path d="M897.3 288.4 L904.3 288.4 L881.1 296.5 L872.2 296.5 Z" fill="#f4efe6"/>
+<path d="M1044.7 288.4 L1051.7 288.4 L1069.1 296.5 L1060.1 296.5 Z" fill="#f4efe6"/>
+<path d="M904.3 288.4 L1044.7 288.4 L1060.1 296.5 L881.1 296.5 Z" fill="#3a3444"/>
+<path d="M972.4 288.4 L976.6 288.4 L973.3 296.5 L967.9 296.5 Z" fill="#ffd86b"/>
+<path d="M872.2 296.5 L881.1 296.5 L853.6 305.7 L842.4 305.7 Z" fill="#d8342c"/>
+<path d="M1060.1 296.5 L1069.1 296.5 L1087.5 305.7 L1076.4 305.7 Z" fill="#d8342c"/>
+<path d="M881.1 296.5 L1060.1 296.5 L1076.4 305.7 L853.6 305.7 Z" fill="#403a4b"/>
+<path d="M842.4 305.7 L853.6 305.7 L821.2 315.9 L807.6 315.9 Z" fill="#f4efe6"/>
+<path d="M1076.4 305.7 L1087.5 305.7 L1106.6 315.9 L1093.0 315.9 Z" fill="#f4efe6"/>
+<path d="M853.6 305.7 L1076.4 305.7 L1093.0 315.9 L821.2 315.9 Z" fill="#3a3444"/>
+<path d="M961.6 305.7 L968.3 305.7 L961.2 315.9 L953.0 315.9 Z" fill="#ffd86b"/>
+<path d="M807.6 315.9 L821.2 315.9 L783.5 327.2 L767.2 327.2 Z" fill="#d8342c"/>
+<path d="M1093.0 315.9 L1106.6 315.9 L1125.8 327.2 L1109.5 327.2 Z" fill="#d8342c"/>
+<path d="M821.2 315.9 L1093.0 315.9 L1109.5 327.2 L783.5 327.2 Z" fill="#403a4b"/>
+<path d="M767.2 327.2 L783.5 327.2 L739.9 339.6 L720.7 339.6 Z" fill="#f4efe6"/>
+<path d="M1109.5 327.2 L1125.8 327.2 L1144.4 339.6 L1125.2 339.6 Z" fill="#f4efe6"/>
+<path d="M783.5 327.2 L1109.5 327.2 L1125.2 339.6 L739.9 339.6 Z" fill="#3a3444"/>
+<path d="M941.6 327.2 L951.4 327.2 L938.3 339.6 L926.8 339.6 Z" fill="#ffd86b"/>
+<path d="M720.7 339.6 L739.9 339.6 L689.8 353.1 L667.3 353.1 Z" fill="#d8342c"/>
+<path d="M1125.2 339.6 L1144.4 339.6 L1162.0 353.1 L1139.5 353.1 Z" fill="#d8342c"/>
+<path d="M739.9 339.6 L1125.2 339.6 L1139.5 353.1 L689.8 353.1 Z" fill="#403a4b"/>
+<path d="M667.3 353.1 L689.8 353.1 L632.4 367.7 L606.5 367.7 Z" fill="#f4efe6"/>
+<path d="M1139.5 353.1 L1162.0 353.1 L1177.7 367.7 L1151.7 367.7 Z" fill="#f4efe6"/>
+<path d="M689.8 353.1 L1139.5 353.1 L1151.7 367.7 L632.4 367.7 Z" fill="#3a3444"/>
+<path d="M907.9 353.1 L921.4 353.1 L899.9 367.7 L884.3 367.7 Z" fill="#ffd86b"/>
+<path d="M606.5 367.7 L632.4 367.7 L567.1 383.3 L537.4 383.3 Z" fill="#d8342c"/>
+<path d="M1151.7 367.7 L1177.7 367.7 L1190.9 383.3 L1161.2 383.3 Z" fill="#d8342c"/>
+<path d="M632.4 367.7 L1151.7 367.7 L1161.2 383.3 L567.1 383.3 Z" fill="#403a4b"/>
+<path d="M537.4 383.3 L567.1 383.3 L493.0 400.0 L459.3 400.0 Z" fill="#f4efe6"/>
+<path d="M1161.2 383.3 L1190.9 383.3 L1200.7 400.0 L1167.0 400.0 Z" fill="#f4efe6"/>
+<path d="M567.1 383.3 L1161.2 383.3 L1167.0 400.0 L493.0 400.0 Z" fill="#3a3444"/>
+<path d="M855.2 383.3 L873.0 383.3 L840.1 400.0 L819.9 400.0 Z" fill="#ffd86b"/>
+<rect x="1180" y="0" width="20" height="20" fill="#17112e"/>
+<rect x="1200" y="0" width="20" height="20" fill="#f4efe6"/>
+<rect x="1220" y="0" width="20" height="20" fill="#17112e"/>
+<rect x="1240" y="0" width="20" height="20" fill="#f4efe6"/>
+<rect x="1260" y="0" width="20" height="20" fill="#17112e"/>
+<rect x="1180" y="20" width="20" height="20" fill="#f4efe6"/>
+<rect x="1200" y="20" width="20" height="20" fill="#17112e"/>
+<rect x="1220" y="20" width="20" height="20" fill="#f4efe6"/>
+<rect x="1240" y="20" width="20" height="20" fill="#17112e"/>
+<rect x="1260" y="20" width="20" height="20" fill="#f4efe6"/>
+<rect x="1180" y="40" width="20" height="20" fill="#17112e"/>
+<rect x="1200" y="40" width="20" height="20" fill="#f4efe6"/>
+<rect x="1220" y="40" width="20" height="20" fill="#17112e"/>
+<rect x="1240" y="40" width="20" height="20" fill="#f4efe6"/>
+<rect x="1260" y="40" width="20" height="20" fill="#17112e"/>
+<rect x="1180" y="60" width="20" height="20" fill="#f4efe6"/>
+<rect x="1200" y="60" width="20" height="20" fill="#17112e"/>
+<rect x="1220" y="60" width="20" height="20" fill="#f4efe6"/>
+<rect x="1240" y="60" width="20" height="20" fill="#17112e"/>
+<rect x="1260" y="60" width="20" height="20" fill="#f4efe6"/>
+<rect width="1280" height="400" fill="url(#fade)"/>
+<text x="64" y="104" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="20" letter-spacing="6" fill="#ffd86b">NATIVE ON iPHONE</text>
+<text x="61" y="184" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="74" font-weight="800" letter-spacing="2" fill="#fff6e8">MARIO KART</text>
+<text x="61" y="252" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="74" font-weight="800" letter-spacing="2" fill="#fff6e8">WORLD</text>
+<rect x="64" y="288" width="225" height="34" rx="17" fill="#ffd86b" fill-opacity="0.14" stroke="#ffd86b" stroke-opacity="0.6"/>
+<text x="176.5" y="311" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="17" text-anchor="middle" fill="#fff6e8">ARM64, no emulation</text>
+<rect x="303" y="288" width="103" height="34" rx="17" fill="#ffd86b" fill-opacity="0.14" stroke="#ffd86b" stroke-opacity="0.6"/>
+<text x="354.5" y="311" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="17" text-anchor="middle" fill="#fff6e8">Metal 4</text>
+<rect x="420" y="288" width="150" height="34" rx="17" fill="#ffd86b" fill-opacity="0.14" stroke="#ffd86b" stroke-opacity="0.6"/>
+<text x="495.0" y="311" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="17" text-anchor="middle" fill="#fff6e8">Version 1.8.0</text>
+</svg>
